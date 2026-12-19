@@ -1,0 +1,11 @@
+.git
+.github
+.gradle
+.idea
+.kotlin
+**/build
+docs
+out
+local.properties
+.env
+README.md
