@@ -42,6 +42,9 @@ class AccountViewModelTest {
 
     private fun waitFor(session: Session) = runBlocking { screen.session.first { it == session } }
 
+    /** The session opens a moment before the form is free again. */
+    private fun waitForTheForm() = runBlocking { screen.form.first { !it.busy } }
+
     private fun waitFor(problem: AccountProblem) = runBlocking { screen.form.first { it.problem == problem } }
 
     @Test
@@ -54,10 +57,11 @@ class AccountViewModelTest {
 
         screen.logOut()
         waitFor(Session.LOGGED_OUT)
-        assertEquals(AccountForm(), runBlocking { screen.form.first { !it.busy } })
+        assertEquals(AccountForm(), waitForTheForm())
 
         fill(" ana@exemplo.com ", "segredo-da-ana")
         waitFor(Session.LOGGED_IN)
+        assertEquals(AccountForm(), waitForTheForm())
     }
 
     @Test
@@ -103,7 +107,7 @@ class AccountViewModelTest {
         screen.submit()
 
         waitFor(Session.LOGGED_IN)
-        assertEquals(AccountForm(), runBlocking { screen.form.first { !it.busy } })
+        assertEquals(AccountForm(), waitForTheForm())
     }
 
     @Test
