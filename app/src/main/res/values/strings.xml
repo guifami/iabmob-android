@@ -1,16 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">IAB Mob</string>
-    <string name="register">Rotas</string>
-    <string name="incidents">Resultados</string>
-    <string name="start_location">Local de Partida: %1$s</string>
-    <string name="destination">Destino: %1$s</string>
-    <string name="estimated_time">Tempo estimado: &lt;b&gt;%1$s&lt;/b&gt;</string>
-    <string name="best_option">Melhor opção: &lt;b&gt;%1$s&lt;/b&gt;</string>
-    <string name="cheapest_option">Opção mais barata: %s</string>
-    <string name="travel_info">%1$s \n %2$s</string>
-    <string name="sustainable_option">Rota Sustentável: %1$s, Tempo: %2$s</string>
-    <string name="route_time">Tempo: %s</string>
-    <string name="route_distance">Distância: %s</string>
-    <string name="route_price">Preço: %s</string>
-    <string name="transport_type">Transporte: %s</string>
+
+    <string name="login_title">Entre na sua conta</string>
+    <string name="login_action">Entrar</string>
+    <string name="login_to_register">Não tem conta? Crie aqui</string>
+    <string name="register_title">Crie a sua conta</string>
+    <string name="register_action">Registrar</string>
+    <string name="register_to_login">Já tem uma conta? Entre aqui</string>
+    <string name="email">E-mail</string>
+    <string name="password">Senha</string>
+    <string name="log_out">Sair</string>
+    <string name="error_email">Informe um e-mail válido.</string>
+    <string name="error_password">A senha precisa de pelo menos 8 caracteres.</string>
+    <string name="error_credentials">E-mail ou senha incorretos.</string>
+    <string name="error_taken">Este e-mail já tem uma conta.</string>
+
+    <string name="tab_routes">Rotas</string>
+    <string name="tab_results">Resultados</string>
+    <string name="demonstration">Demonstração</string>
+    <string name="start">Local de partida</string>
+    <string name="destination">Destino</string>
+    <string name="calculate">Calcular rota</string>
+    <string name="my_location">Ir para a minha localização</string>
+    <string name="error_location">Não foi possível saber onde você está. Confira a permissão e o GPS.</string>
+    <string name="error_empty">Informe a partida e o destino.</string>
+    <string name="error_start">Não encontramos o local de partida.</string>
+    <string name="error_destination">Não encontramos o destino.</string>
+    <string name="error_no_route">Nenhuma rota liga esses lugares.</string>
+    <string name="error_offline">Não foi possível buscar as rotas. Confira a internet e tente de novo.</string>
+
+    <string name="no_results">Nenhuma rota ainda</string>
+    <string name="no_results_hint">Calcule uma rota para comparar o tempo, o preço e o impacto de cada opção.</string>
+    <string name="trip">%1$s até %2$s</string>
+    <string name="fastest">Mais rápida</string>
+    <string name="cheapest">Mais barata</string>
+    <string name="greenest">Mais verde</string>
+    <string name="unavailable">Esta opção não existe para esse caminho.</string>
+    <string name="time">Tempo</string>
+    <string name="distance">Distância</string>
+    <string name="price">Preço estimado</string>
+    <string name="transport">Transporte</string>
+    <string name="driving">Carro</string>
+    <string name="transit">Público</string>
+    <string name="walking">A pé</string>
+    <string name="bicycling">Bicicleta</string>
+    <string name="you_are_here">Você está aqui</string>
+    <string name="map">Mapa</string>
 </resources>
